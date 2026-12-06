@@ -1,0 +1,5 @@
+﻿.venv/
+sales_*.csv
+*.jsonl
+*.parquet
+__pycache__/
