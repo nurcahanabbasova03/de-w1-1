@@ -90,5 +90,3 @@ CSV parser dırnaq daxilindəki vergülü ayırıcı kimi yox, mətnin bir hiss�
 
 2\. \*\*DuckDB `DESCRIBE`:\*\* CSV-nin tiplərini oxumadan görmək olur və `amount`-un `VARCHAR` çıxması vergüllü sətirləri üzə çıxardı.
 
-3\. \*\*Sətir sayı və ilk sətirlər (`Measure-Object`, `Get-Content -TotalCount`):\*\* faylı Excel-də açmadan ölçüsünü və quruluşunu bildim.
-
